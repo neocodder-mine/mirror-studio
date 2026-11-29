@@ -1,0 +1,499 @@
+:root {
+    --bg: var(--brand-background);
+    --fg: #f8f4f2;
+    --muted: #b9aeb1;
+    --line: #efb9b626;
+    --accent: var(--brand-accent);
+    --crimson: var(--brand-crimson);
+    --steel: #d6dce8;
+    --ice: var(--brand-ice);
+    --mint: #8ee6be;
+}
+
+body {
+    background: var(--bg);
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+::selection {
+    background: var(--brand-crimson);
+    color: #fff;
+}
+
+button:focus-visible,a:focus-visible,input:focus-visible {
+    outline-color: var(--brand-ice);
+}
+
+.project h3,#featureCopy h3,#modalTitle,.project-links a,.card-download,#featureCopy a,.modal-action a,input,textarea,[contenteditable=true] {
+    user-select: text;
+    -webkit-user-select: text;
+}
+
+img,svg {
+    -webkit-user-drag: none;
+}
+
+.ambient {
+    background: radial-gradient(ellipse at 78% 8%,#62151d 0%,transparent 42%),radial-gradient(ellipse at 0% 66%,#341017 0%,transparent 35%),var(--brand-background);
+}
+
+.beam {
+    opacity: .13;
+    background: linear-gradient(90deg,transparent,var(--brand-crimson),#ed7975,transparent);
+}
+
+.beam.b2 {
+    background: linear-gradient(90deg,transparent,#881122,#dd3641,transparent);
+}
+
+.cursor-halo {
+    background: radial-gradient(520px circle at var(--px,50%) var(--py,30%),#f05a5a13,transparent 78%);
+}
+
+.glass {
+    background: linear-gradient(145deg,#ffe4e415,#4d17201e 48%,#e0a9ab0e);
+    border-color: #edb6b52c;
+    box-shadow: inset 0 1px 1px #ffffff25,inset 0 -1px 1px #ed62601c,0 18px 60px #0006;
+}
+
+.glass:before {
+    background: linear-gradient(135deg,#ffe0dd77,transparent 22%,transparent 78%,#d62b2d66);
+}
+
+.nav {
+    background: linear-gradient(120deg,#221216d9,#2c1118c9);
+    border-color: #e5b8b339;
+}
+
+.logo {
+    background: #d62b2d24;
+    border-color: #ef4a4c66;
+}
+
+.logo svg path:first-child {
+    stroke: #ffb2ad;
+}
+
+.logo svg path:last-child {
+    stroke: var(--brand-ice);
+}
+
+.brand small {
+    color: #c4a7a8;
+}
+
+.navlinks {
+    color: #c6b4b6;
+}
+
+.navlinks a.active {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: #ed4a4c;
+    text-underline-offset: 8px;
+}
+
+.lang {
+    color: #e2cecf;
+    background: #fff5f507;
+}
+
+.mobile-links {
+    background: #231217f5;
+}
+
+.scroll-meter span {
+    background: linear-gradient(90deg,var(--brand-crimson),#ff8d83);
+    box-shadow: 0 0 10px #f15050;
+}
+
+.kinetic-light {
+    background: radial-gradient(360px circle at var(--lx,50%) var(--ly,50%),#ffb5ac18,transparent 75%);
+}
+
+.btn.primary {
+    background: var(--brand-crimson);
+    color: #fff;
+    border-color: #f26360;
+    box-shadow: 0 6px 25px #d62b2d38,inset 0 1px #ffb1a46b;
+}
+
+.btn.primary:hover {
+    background: #b9222a;
+}
+
+.btn.secondary {
+    color: #f1dfe0;
+    background: #fff4f40a;
+    border-color: #e9b4b334;
+}
+
+.hero {
+    min-height: 565px;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 54px 0 52px;
+}
+
+.hero h1 {
+    font-size: clamp(58px,7.1vw,100px);
+    letter-spacing: -.078em;
+    font-weight: 810;
+}
+
+.hero h1 span:first-child {
+    color: #f8f4f2!important;
+}
+
+.hero h1 span:last-child {
+    color: #f05250!important;
+}
+
+.eyebrow {
+    color: #ef9c98;
+    letter-spacing: 2.2px;
+}
+
+.eyebrow:before {
+    background: #ed4a4c;
+    box-shadow: 0 0 13px var(--brand-crimson);
+}
+
+.hero p,.feature p,.project p,.about p {
+    color: #c3b9bb;
+}
+
+.hero-note {
+    color: #ae9fa4;
+}
+
+.hero-note i {
+    background: var(--brand-ice);
+    box-shadow: 0 0 12px var(--brand-ice);
+}
+
+.hero-art {
+    height: 500px;
+}
+
+.hero-art>svg {
+    width: 112%;
+    max-width: 660px;
+    filter: drop-shadow(0 0 30px #c22b342b);
+}
+
+.hero-chip {
+    right: 0;
+    bottom: 18px;
+    background: #251318e0;
+    border-color: #edb6b53b;
+}
+
+.chip-icon {
+    background: #d62b2d26;
+    color: #ffaca8;
+    border-color: #f15b5b55;
+}
+
+.hero-chip small {
+    color: #c6aeb1;
+}
+
+.section-head {
+    padding-top: 18px;
+    border-top: 1px solid #edb6b525;
+}
+
+.section-head h2 {
+    font-weight: 760;
+}
+
+.count,.coord {
+    color: #c1a4a7;
+}
+
+.feature {
+    grid-template-columns: .85fr 1.15fr;
+    border-radius: 26px;
+}
+
+.feature-image {
+    background: radial-gradient(ellipse at 50% 40%,#49171e,#190f13 75%);
+    border-right: 1px solid #edb6b525;
+}
+
+.feature-copy {
+    background: #1b0e1280;
+    padding: 38px;
+}
+
+.feature .tag.released {
+    color: #ffc4bf;
+    background: #d62b2d22;
+    border-color: #ed4b4b50;
+}
+
+.project-grid {
+    gap: 18px;
+}
+
+.project {
+    background: linear-gradient(165deg,#24151a,#160e12);
+    border-radius: 23px;
+}
+
+.project-visual {
+    height: 192px;
+    background: radial-gradient(ellipse at 50% 42%,var(--cardGlow),#211217 78%);
+    border-bottom: 1px solid #edb6b522;
+}
+
+.official-art {
+    background-image: linear-gradient(#f7cfce09 1px,transparent 1px),linear-gradient(90deg,#f7cfce09 1px,transparent 1px);
+}
+
+.mod-icon {
+    background: #28171c;
+    box-shadow: 0 12px 30px #0008,0 0 0 1px #f6b9b34a;
+}
+
+.mod-icon span {
+    color: #f3b2b0;
+}
+
+.mod-icon img {
+    background: #170e12;
+}
+
+.art-label {
+    color: #c3a8aa9a;
+}
+
+.project-body {
+    padding: 22px;
+}
+
+.project h3 {
+    font-size: 21px;
+}
+
+.project:hover {
+    border-color: #f06a6766;
+    box-shadow: 0 18px 45px #0008,0 0 35px #d62b2d24;
+}
+
+.project .num {
+    color: #edc1c180;
+}
+
+.category {
+    color: #b39da2;
+}
+
+.card-download {
+    color: #ff9994;
+}
+
+.detail-btn:hover,.project-links a:hover {
+    background: #d62b2d25;
+    border-color: #f1706c66;
+}
+
+.project-links a {
+    color: #ebd3d4;
+}
+
+.filter.active {
+    background: #d62b2d28;
+    color: #ffc6c2;
+    border-color: #e8535355;
+}
+
+.search {
+    color: #d7b6b5;
+}
+
+.search input::placeholder {
+    color: #a58d92;
+}
+
+.stat-pill {
+    background: #edb7b60b;
+    border-color: #efb9b627;
+    color: #f09591;
+}
+
+.stat-pill strong {
+    color: #fff3f1;
+}
+
+.stat-pill small,.stats-strip>div:first-child span,.platform-counts span,.platform-mini,.stats-source {
+    color: #bfa8ac;
+}
+
+.stats-source a {
+    color: #f1a9a5;
+}
+
+.stats-strip {
+    background: #291419a0;
+}
+
+.stats-strip strong {
+    color: #f8c1bc;
+}
+
+.platform-counts b {
+    color: #fff5f2;
+}
+
+.team-panel {
+    background: radial-gradient(ellipse at 50% 35%,#651a2590,transparent 65%),#1b1014;
+}
+
+.orbit-stage:before,.orbit-stage:after {
+    border-color: #e9b1b138;
+}
+
+.orbit-person,.orbit-person img {
+    background: #321a20;
+    border-color: #e8a7a54a;
+    color: #f6cfca;
+}
+
+.orbit-person.selected {
+    border-color: #ff8983;
+    box-shadow: 0 0 0 5px #d62b2d25,0 0 45px #d62b2d48;
+}
+
+.orbit-dot {
+    background: #815159;
+}
+
+.orbit-dot.selected {
+    background: #ff827b;
+    box-shadow: 0 0 10px #e74c4c88;
+}
+
+.orbit-btn {
+    border-color: #f1b3af44;
+    background: #edb6b50a;
+    color: #f7ddda;
+}
+
+.team-info p,.team-source {
+    color: #c2a4a8;
+}
+
+.team-info a {
+    color: #8dd5f1;
+}
+
+.principle {
+    background: #f5b9b508;
+    border-color: #e8a7a51a;
+}
+
+.principle i {
+    color: #f36b66;
+}
+
+.principle small,.footer,.hero-note,.modal-note {
+    color: #b29ca2;
+}
+
+.modal {
+    background: #251318f7;
+}
+
+.modal p,.modal ul {
+    color: #d5c2c5;
+}
+
+.overlay {
+    background: #10080bdb;
+}
+
+.close {
+    background: #271118e0;
+}
+
+.tag.released {
+    color: #8ee6be;
+}
+
+@media (max-width:900px) {
+    .hero {
+        min-height: 480px;
+        gap: 12px;
+    }
+    .hero-art {
+        height: 400px;
+    }
+    .hero h1 {
+        font-size: clamp(50px,8vw,78px);
+    }
+    .feature-copy {
+        padding: 28px;
+    }
+    .project-grid {
+        gap: 14px;
+    }
+}
+
+@media (max-width:650px) {
+    .hero {
+        min-height: auto;
+        padding: 48px 0 16px;
+        gap: 0;
+    }
+    .hero h1 {
+        font-size: clamp(49px,12vw,73px);
+    }
+    .hero-art {
+        height: 340px;
+    }
+    .hero-art>svg {
+        width: 100%;
+        max-height: 350px;
+    }
+    .hero-chip {
+        bottom: 5px;
+        right: 4px;
+    }
+    .feature {
+        grid-template-columns: 1fr;
+    }
+    .feature-image {
+        border-right: 0;
+        border-bottom: 1px solid #edb6b525;
+    }
+    .feature-copy {
+        padding: 25px;
+    }
+    .project-visual {
+        height: 180px;
+    }
+    .project-body {
+        padding: 19px;
+    }
+    .section-head {
+        padding-top: 15px;
+    }
+    .nav {
+        background: #251218ee;
+    }
+}
+
+.project-links .wiki-link {
+    background: #d62b2d25;
+    border-color: #ef66666b;
+    color: #ffdada;
+    font-weight: 700;
+}
+
+.hero h1 .hero-lead {
+    color: #f7fbfc;
+    background: none;
+}
