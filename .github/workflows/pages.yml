@@ -1,0 +1,51 @@
+name: Publish Mirror Studio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '17 * * * *'
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mirror-studio-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v5
+      - name: Refresh CurseForge statistics
+        env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
+        run: |
+          if [ -z "$CURSEFORGE_API_KEY" ]; then
+            echo 'No CurseForge key configured; publishing bundled statistics.'
+          elif ! python3 update_stats.py; then
+            echo '::warning::CurseForge refresh failed; existing statistics retained.'
+            if [ "$GITHUB_EVENT_NAME" = schedule ]; then exit 1; fi
+          fi
+      - name: Stage public website
+        run: |
+          mkdir -p _site
+          cp index.html wiki.html header.css header.js wiki.css wiki.js wiki-data.js stats.json _site/
+          cp -R assets _site/assets
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
