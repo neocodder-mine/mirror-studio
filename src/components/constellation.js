@@ -1,7 +1,10 @@
-import { enabled } from '../wiki/state.js';
+import { enabled, relic } from '../wiki/state.js';
 const sprite = {};
 let animId = 0, visibleCanvases = [], loaded = false;
-const coordinates = [[10, 2], [10, 28], [10, 18], [2, 18], [19, 18]], edges = [[0, 2], [2, 3], [2, 4], [2, 1]];
+const { coordinates, edges } = relic?.research ?? {
+    coordinates: [[10, 2], [10, 28], [10, 18], [2, 18], [19, 18]],
+    edges: [[0, 2], [2, 3], [2, 4], [2, 1]]
+};
 const getImg = name => new Promise((res, rej) => {
     let im = new Image();
     im.onload = () => res(im);

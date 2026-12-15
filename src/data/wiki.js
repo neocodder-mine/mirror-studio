@@ -1,4 +1,5 @@
 import { relicArticles } from './wiki/reliquified-goety.js';
+import { christmasArticles } from './wiki/reliquified-christmas.js';
 import { backpackArticles } from './wiki/backpack.js';
 import { cinematicArticles } from './wiki/cinematic.js';
 
@@ -8,12 +9,26 @@ export const wikiData = {
     "id": "reliquified",
     "name": "Reliquified Goety",
     "repo": "reliquified-goety",
+    "kind": "relic",
     "icon": "https://cdn.modrinth.com/data/406HdE7Y/5f06a072d9cd00b90a8e5ed46bab364dfcc5a6ca.gif",
     "initial": "RG",
     "version": "1.21.1 · NeoForge",
     "desc": [
       "Relics, abilities and loot locations.",
       "Реликвии, способности и места добычи."
+    ]
+  },
+  {
+    "id": "reliquified-christmas",
+    "name": "Reliquified Christmas",
+    "repo": "Reliquified-Christmas",
+    "kind": "relic",
+    "icon": "assets/christmas/new_year_hat.png",
+    "initial": "RC",
+    "version": "1.21.1 · NeoForge",
+    "desc": [
+      "Eight festive relics, their abilities and where to find them.",
+      "Восемь праздничных реликвий, их способности и места добычи."
     ]
   },
   {
@@ -41,5 +56,5 @@ export const wikiData = {
     ]
   }
 ],
-  articles: [...relicArticles, ...backpackArticles, ...cinematicArticles]
+  articles: [...relicArticles, ...christmasArticles, ...backpackArticles, ...cinematicArticles]
 };

@@ -17,6 +17,7 @@ export const en = {
     "featuredDesc": "27 slots. Your own model. A lightweight backpack made for players who want storage without unnecessary complexity.",
     "addon": "Add-on",
     "download": "Get the mod",
+    "sourceCode": "Source code",
     "details": "Details",
     "catalogEyebrow": "The workshop",
     "catalogTitle": "Our projects.",

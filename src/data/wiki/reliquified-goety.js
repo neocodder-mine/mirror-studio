@@ -109,6 +109,7 @@ export const relicArticles = [
       "Бегите быстрее и ходите по воздуху."
     ],
     "accent": "#65a8ec",
+    "lootChance": "15%",
     "loot": [
       "Wind Shrines",
       "Святилища ветра"
@@ -207,6 +208,7 @@ export const relicArticles = [
       "Бросайте многоразовый мешочек с ядовитым облаком."
     ],
     "accent": "#b8d549",
+    "lootChance": "15%",
     "loot": [
       "Blighted Shacks",
       "Осквернённые хижины"
@@ -297,6 +299,7 @@ export const relicArticles = [
       "Расходуйте души для экстренного лечения."
     ],
     "accent": "#8296ff",
+    "lootChance": "15%",
     "loot": [
       "Ruined Monasteries",
       "Разрушенные монастыри"
@@ -499,6 +502,7 @@ export const relicArticles = [
       "Ослабляйте удары, чините снаряжение и становитесь призраком."
     ],
     "accent": "#b474ee",
+    "lootChance": "15%",
     "loot": [
       "Crypts",
       "Склепы"
@@ -614,6 +618,7 @@ export const relicArticles = [
       "Поджигайте стрелы и открывайте дополнительный выстрел."
     ],
     "accent": "#f29d4f",
+    "lootChance": "15%",
     "loot": [
       "Blacksmith chests",
       "Сундуки кузницы"
@@ -832,6 +837,7 @@ export const relicArticles = [
       "Собирайте дополнительные души и высвобождайте Мучение."
     ],
     "accent": "#e3ba64",
+    "lootChance": "15%",
     "loot": [
       "Assembly treasure",
       "Сокровищница сборочного комплекса"
@@ -964,6 +970,7 @@ export const relicArticles = [
       "Временно подчиняйте существ своей воле."
     ],
     "accent": "#cf8df1",
+    "lootChance": "15%",
     "loot": [
       "Sorcerous Keep treasure",
       "Сокровищница колдовской крепости"

@@ -35,7 +35,7 @@ mirror-studio/
 ├── src/
 │   ├── components/                # Header, cards, modal, lens and constellation
 │   ├── data/                      # Project/team records and separate mod articles
-│   │   └── wiki/                  # Reliquified Goety, Backpack, Cinematic API
+│   │   └── wiki/                  # Individual mod articles
 │   ├── domain/                    # Ranking and typed relic scaling calculations
 │   ├── home/                      # Home page rendering, state and interactions
 │   ├── locales/                   # Russian and English home-page translations
@@ -78,6 +78,7 @@ The previous CurseForge HTTP 403 authentication problem is separate from this re
 
 ## Artwork credits
 
+- Reliquified Christmas item textures: https://github.com/neocodder-mine/Reliquified-Christmas
 - Reliquified Goety item textures: https://github.com/neocodder-mine/reliquified-goety
 - Relics research textures: https://github.com/Octo-Studios/relics
 

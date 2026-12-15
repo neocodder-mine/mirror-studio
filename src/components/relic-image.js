@@ -1,9 +1,11 @@
 import { enabled } from '../wiki/state.js';
 import { esc, loc } from '../wiki/format.js';
 const animNames = new Set(['boots_of_swiftness', 'corrupted_seeds', 'soul_healer', 'ghoste_cloack', 'flaming_quiver', 'absorption_ring', 'compulsion_pearl']);
+const christmasAnimations = new Set(['gingerbread_belt', 'new_year_hat']);
 const gifFor = src => {
-    let name = String(src || '').match(/([^/]+)\.png$/)?.[1];
-    return animNames.has(name) ? 'assets/relics/' + name + '.gif' : null;
+    const [, folder, name] = String(src || '').match(/^assets\/(relics|christmas)\/([^/]+)\.png$/) ?? [];
+    const animations = folder === 'christmas' ? christmasAnimations : animNames;
+    return animations.has(name) ? 'assets/' + folder + '/' + name + '.gif' : null;
 };
 function syncRelicMotion() {
     document.querySelectorAll('img[data-still]').forEach(im => {

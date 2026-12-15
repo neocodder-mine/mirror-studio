@@ -20,7 +20,7 @@ function progression(p) {
 }
 function loot(a) {
     let s = a.sections.find(s => s.title[0] === 'Where to find');
-    return `<section id="loot" class="article-block loot-block"><h2>${L('Loot', 'Добыча')}</h2>${a.loot ? `<div class="loot-head"><span class="loot-dot"></span><strong>${esc(loc(a.loot))}</strong><span class="loot-chance">15%</span></div>${s ? `<details class="loot-details"><summary>${L('Exact loot tables', 'Таблицы добычи')}</summary>${loc(s.body)}</details>` : ''}` : `<p>${L('A survival loot table is not specified in the current source.', 'В текущем коде таблица добычи для выживания не задана.')}</p>`}</section>`;
+    return `<section id="loot" class="article-block loot-block"><h2>${L('Loot', 'Добыча')}</h2>${a.loot ? `<div class="loot-head"><span class="loot-dot"></span><strong>${esc(loc(a.loot))}</strong>${a.lootChance ? `<span class="loot-chance">${esc(a.lootChance)}</span>` : ''}</div>${s ? `<details class="loot-details"><summary>${a.lootChance ? L('Exact loot tables', 'Таблицы добычи') : L('Loot rules', 'Правила добычи')}</summary>${loc(s.body)}</details>` : ''}` : `<p>${L('A survival loot table is not specified in the current source.', 'В текущем коде таблица добычи для выживания не задана.')}</p>`}</section>`;
 }
 function abilityCard(a, i, p) {
     let s = states[i];

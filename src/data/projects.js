@@ -2,6 +2,7 @@
 export const projects = [
     {
         "id": "reliquified",
+        "documentation": true,
         "cfId": 1807801,
         "downloads": 202,
         "updated": "2026-11-28",
@@ -40,7 +41,32 @@ export const projects = [
         "discord": "https://discord.gg/v9sXaDhdB2"
     },
     {
+        "id": "reliquified-christmas",
+        "documentation": true,
+        "updated": "2026-12-14",
+        "icon": "assets/christmas/new_year_hat.png",
+        "initials": "RC",
+        "name": "Reliquified Christmas",
+        "status": "released",
+        "category": ["Magic · Add-on", "Магия · Аддон"],
+        "version": "1.21.1 · NeoForge",
+        "color": "#e66a75",
+        "kind": "relic",
+        "desc": [
+            "Eight festive relics for Relics, from a throwable snow globe to a sled that freezes water and takes flight.",
+            "Восемь праздничных реликвий для Relics: от метательного шара со снегом до летающих саней, которые замораживают воду."
+        ],
+        "features": [
+            ["Eight festive relics with upgradeable abilities", "Sled with ice trails, snow boost and flight", "Higher relic weights in snowy biomes"],
+            ["Восемь праздничных реликвий с прокачиваемыми способностями", "Сани с ледяным следом, ускорением и полётом", "Повышенный вес реликвий в добыче снежных биомов"]
+        ],
+        "github": "https://github.com/neocodder-mine/Reliquified-Christmas",
+        "discord": "https://discord.gg/v9sXaDhdB2",
+        "discordStudio": true
+    },
+    {
         "id": "backpacks",
+        "documentation": true,
         "cfId": 1830195,
         "downloads": 35,
         "updated": "2026-11-27",
@@ -79,6 +105,7 @@ export const projects = [
     },
     {
         "id": "cinematic",
+        "documentation": true,
         "cfId": 1822568,
         "downloads": 14,
         "updated": "2026-11-22",

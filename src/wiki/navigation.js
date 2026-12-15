@@ -10,7 +10,7 @@ function renderSide() {
             return '';
         }
         total += entries.length;
-        return `<div class="side-mod"><a href="${href(m.id)}" class="${m === mod && !article ? 'selected' : ''}">${image(m, 'tiny')}<span>${esc(m.name)}</span></a>${(m === mod || search || !mod) && entries.length ? `<div class="side-entries"><div class="subgroup">${m.id === 'reliquified' ? L('Relics', 'Реликвии') : L('Guides', 'Руководства')}</div>${entries.map(a => `<a href="${link(a)}" class="${a === article ? 'selected' : ''}" ${a === article ? 'aria-current="page"' : ''}>${a.icon ? `<img class="side-pixel" ${relicAttrs(a.icon)} alt="">` : ''}${esc(loc(a.title))}</a>`).join('')}</div>` : ''}</div>`;
+        return `<div class="side-mod"><a href="${href(m.id)}" class="${m === mod && !article ? 'selected' : ''}">${image(m, 'tiny')}<span>${esc(m.name)}</span></a>${(m === mod || search || !mod) && entries.length ? `<div class="side-entries"><div class="subgroup">${m.kind === 'relic' ? L('Relics', 'Реликвии') : L('Guides', 'Руководства')}</div>${entries.map(a => `<a href="${link(a)}" class="${a === article ? 'selected' : ''}" ${a === article ? 'aria-current="page"' : ''}>${a.icon ? `<img class="side-pixel" ${relicAttrs(a.icon)} alt="">` : ''}${esc(loc(a.title))}</a>`).join('')}</div>` : ''}</div>`;
     }).join('');
     if (search) {
         $('#sideNav').insertAdjacentHTML('afterbegin', `<div class="search-result-count">${L('Articles found', 'Найдено статей')}: ${total}</div>`);
