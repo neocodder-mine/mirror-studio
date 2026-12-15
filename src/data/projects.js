@@ -18,17 +18,17 @@ export const projects = [
         "color": "#99c7db",
         "kind": "relic",
         "desc": [
-            "Seven magical relics bridging Relics and Goety. Discover soul-powered abilities in Goety dungeons.",
-            "Семь магических реликвий для Relics и Goety. Откройте способности, питающиеся душами, в подземельях Goety."
+            "Magical relics bridging Relics and Goety, with soul-powered abilities, water attacks and protective shields.",
+            "Магические реликвии для Relics и Goety со способностями за души, водяными атаками и защитными щитами."
         ],
         "features": [
             [
-                "Seven discoverable relics",
+                "Eleven relics documented in the wiki",
                 "Soul-powered healing and equipment repair",
                 "Relics progression and abilities"
             ],
             [
-                "Семь уникальных реликвий",
+                "Одиннадцать реликвий в wiki",
                 "Лечение и ремонт с помощью душ",
                 "Прогрессия и способности Relics"
             ]

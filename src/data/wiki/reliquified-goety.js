@@ -1219,5 +1219,75 @@ export const relicArticles = [
     ],
     "accent": "#e8b263",
     "loot": null
+  },
+  {
+    mod: 'reliquified',
+    id: 'underwater_whip',
+    title: ['Underwater Whip', 'Подводный хлыст'],
+    desc: ['Either hand · relicgoety:underwater_whip', 'Любая рука · relicgoety:underwater_whip'],
+    summary: [
+      'Strike with a water tentacle that gains new effects underwater.',
+      'Атакуйте водяным щупальцем, которое получает дополнительные свойства под водой.'
+    ],
+    sections: [],
+    group: 'relics',
+    icon: 'assets/relics/underwater_whip.png',
+    accent: '#5cc8e7',
+    progression: {
+      maxRank: 5,
+      initial: 10,
+      factor: 0.24,
+      abilities: [{
+        name: ['Water Whip', 'Водяной хлыст'],
+        stats: [
+          { label: ['Damage', 'Урон'], first: 4, best: 4, target: 8, unit: 'HP' },
+          { label: ['Base reach', 'Базовая дальность'], first: 4, best: 4, target: 8, unit: 'blocks' },
+          { label: ['Cooldown', 'Перезарядка'], first: 1.5, best: 1.5, target: 1, unit: 's', decimals: 2, divisions: 20 }
+        ],
+        description: [
+          'Use the whip in either hand to hit enemies in front of you for {0} within {1}. Hold Use to repeat after {2}. A swing can hit several targets once each and costs no souls. Rank bonuses apply while your head is submerged.',
+          'Нажмите ПКМ с хлыстом в любой руке, чтобы нанести {0} урона противникам перед собой на расстоянии до {1}. Удерживайте ПКМ для повторных взмахов через {2}. Взмах поражает каждую цель один раз и не тратит души. Бонусы ранга действуют, когда голова под водой.'
+        ],
+        modifiers: [
+          { rank: 1, text: ['While submerged, reach increases by 2 blocks.', 'Под водой дальность увеличивается на 2 блока.'] },
+          { rank: 3, text: ['Underwater hits slow targets by 30% for 1.5 seconds. Further hits refresh the duration.', 'Подводные попадания замедляют цели на 30% на 1,5 сек. Повторные попадания обновляют длительность.'] },
+          { rank: 5, text: ['An underwater hit triggers one delayed return swing for half damage. It uses the same cooldown and checks its own hits.', 'Подводное попадание вызывает один отложенный обратный взмах с половиной урона. Взмах использует тот же откат и должен сам попасть по целям.'] }
+        ],
+        experience: ['+3 relic XP per swing that hits at least one target. Extra targets and return swings grant no extra XP.', '+3 опыта реликвии за взмах, попавший хотя бы по одной цели. За дополнительные цели и обратный взмах опыт не начисляется.']
+      }]
+    }
+  },
+  {
+    mod: 'reliquified',
+    id: 'protective_belt',
+    title: ['Protective Belt', 'Защитный пояс'],
+    desc: ['Curios belt · relicgoety:protective_belt', 'Curios: пояс · relicgoety:protective_belt'],
+    summary: ['Equip the belt to gain rechargeable Goety shields.', 'Наденьте пояс, чтобы получить восстанавливаемые щиты Goety.'],
+    sections: [],
+    group: 'relics',
+    icon: 'assets/relics/protective_belt.png',
+    accent: '#bca1ef',
+    progression: {
+      maxRank: 5,
+      initial: 10,
+      factor: 0.24,
+      abilities: [{
+        name: ['Bulwark', 'Оплот'],
+        stats: [
+          { label: ['Shields', 'Количество щитов'], first: 3, best: 3, target: 8, unit: '' },
+          { label: ['Recovery time', 'Время восстановления'], first: 120, best: 120, target: 90, unit: 's' }
+        ],
+        description: [
+          'Grants {0} Goety shields while equipped, without spending souls or replacing shields from spells. Strong hits can break several shields. After the last shield breaks, the full pool returns after {1}. Removing the belt or disabling the ability clears its shields and starts recovery.',
+          'Надетый пояс создаёт {0} щита Goety, не расходуя души и не заменяя щиты от заклинаний. Сильные удары могут разбить несколько щитов. После разрушения последнего щита весь запас восстанавливается за {1}. Снятие пояса или отключение способности убирает его щиты и запускает восстановление.'
+        ],
+        modifiers: [
+          { rank: 1, text: ['Each belt shield broken by a creature attack grants 3 souls. Fire and fall damage grant no souls.', 'За каждый щит пояса, разрушенный атакой существа, начисляется 3 души. Огонь и падение души не дают.'] },
+          { rank: 3, text: ['The damage threshold for breaking each additional belt shield increases by 5, from 15 to 20 with default Goety settings.', 'Порог урона для разрушения каждого дополнительного щита пояса повышается на 5, с 15 до 20 при стандартных настройках Goety.'] },
+          { rank: 5, text: ['When damage breaks the last belt shield, gain Resistance I for 3 seconds.', 'При разрушении последнего щита уроном вы получаете Сопротивление I на 3 сек.'] }
+        ],
+        experience: ['+3 relic XP per belt shield broken by damage.', '+3 опыта реликвии за каждый щит пояса, разрушенный уроном.']
+      }]
+    }
   }
 ];

@@ -10,6 +10,7 @@ export interface RelicStat {
     target: number;
     decimals?: number;
     rate?: number;
+    divisions?: number;
 }
 
 export function cap(progression: RankProgression, rank: number): number {
@@ -32,6 +33,6 @@ export function statValue(stat: RelicStat, level: number, quality: number, end: 
     const upper = Math.max(stat.first, stat.target);
     const clamped = Math.min(upper, Math.max(lower, scaled));
 
-    const precision = 10 ** (stat.decimals ?? 0);
+    const precision = stat.divisions ?? 10 ** (stat.decimals ?? 0);
     return Math.round(Math.round(clamped * 1e5) / 1e5 * precision) / precision;
 }
