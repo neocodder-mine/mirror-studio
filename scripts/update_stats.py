@@ -8,7 +8,7 @@ import urllib.request
 from pathlib import Path
 
 PUBLIC = Path(__file__).resolve().parent.parent / "public"
-MOD_IDS = (1807801, 1830195, 1822568)
+MOD_IDS = (1807801, 1877518, 1830195, 1822568)
 ENDPOINT = "https://api.curseforge.com/v1/mods"
 
 

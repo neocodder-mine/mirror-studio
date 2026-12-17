@@ -31,7 +31,9 @@ async function refreshCF() {
                 };
             }
             const v = data.mods?.[p.cfId];
-            if (!v || !Number.isSafeInteger(v.downloads) || v.downloads < 0 || typeof v.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v.updated) || !Number.isFinite(Date.parse(v.updated))) {
+            const validDownloads = (Number.isSafeInteger(v?.downloads) && v.downloads >= 0)
+                || (data.source === 'snapshot' && v?.downloads === null);
+            if (!validDownloads || typeof v.updated !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v.updated) || !Number.isFinite(Date.parse(v.updated))) {
                 throw Error('Invalid stats');
             }
             return {
@@ -42,8 +44,10 @@ async function refreshCF() {
             if (!v) {
                 continue;
             }
-            p.downloads = v.downloads;
-            p.updated = v.updated;
+            if (v.downloads !== null) {
+                p.downloads = v.downloads;
+                p.updated = v.updated;
+            }
             if (typeof v.icon === 'string' && /^https:\/\/media\.forgecdn\.net\//.test(v.icon) && (!p.icon.endsWith('.gif') || /\.gif(?:\?|$)/i.test(v.icon))) {
                 p.icon = v.icon;
             }

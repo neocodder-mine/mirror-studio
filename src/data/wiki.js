@@ -23,7 +23,7 @@ export const wikiData = {
     "name": "Reliquified Christmas",
     "repo": "Reliquified-Christmas",
     "kind": "relic",
-    "icon": "assets/christmas/new_year_hat.png",
+    "icon": "assets/christmas/project-logo.gif",
     "initial": "RC",
     "version": "1.21.1 · NeoForge",
     "desc": [

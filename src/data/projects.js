@@ -42,9 +42,10 @@ export const projects = [
     },
     {
         "id": "reliquified-christmas",
+        "cfId": 1877518,
         "documentation": true,
         "updated": "2026-12-14",
-        "icon": "assets/christmas/new_year_hat.png",
+        "icon": "assets/christmas/project-logo.gif",
         "initials": "RC",
         "name": "Reliquified Christmas",
         "status": "released",
@@ -60,6 +61,7 @@ export const projects = [
             ["Eight festive relics with upgradeable abilities", "Sled with ice trails, snow boost and flight", "Higher relic weights in snowy biomes"],
             ["Восемь праздничных реликвий с прокачиваемыми способностями", "Сани с ледяным следом, ускорением и полётом", "Повышенный вес реликвий в добыче снежных биомов"]
         ],
+        "url": "https://www.curseforge.com/minecraft/mc-mods/reliquified-christmas",
         "github": "https://github.com/neocodder-mine/Reliquified-Christmas",
         "discord": "https://discord.gg/v9sXaDhdB2",
         "discordStudio": true
